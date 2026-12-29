@@ -1,0 +1,16 @@
+/build/
+/Secure/Debug/
+/NonSecure/Debug/
+/cmake-build-*/
+
+*.elf
+*.map
+*.o
+*.a
+*.d
+*.list
+*.hex
+*.bin
+*.su
+
+.DS_Store
